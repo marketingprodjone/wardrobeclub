@@ -1,2 +1,2 @@
-# vogue-vault
-Vogue Vault - Amazon fashion finds
+# wardrobeclub
+WardrobeClub - Amazon fashion finds
